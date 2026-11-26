@@ -1,0 +1,182 @@
+{
+ "items": [
+  {
+   "id": "bld",
+   "ar": "صيانة العمارة",
+   "en": "Building maintenance",
+   "g": "m",
+   "b": 300
+  },
+  {
+   "id": "grd",
+   "ar": "الحارس",
+   "en": "Doorman",
+   "g": "m",
+   "b": 400
+  },
+  {
+   "id": "grb",
+   "ar": "الزبالة",
+   "en": "Garbage collection",
+   "g": "m",
+   "b": 100
+  },
+  {
+   "id": "elc",
+   "ar": "الكهرباء",
+   "en": "Electricity",
+   "g": "m",
+   "b": 900
+  },
+  {
+   "id": "net",
+   "ar": "الإنترنت",
+   "en": "Internet",
+   "g": "m",
+   "b": 400
+  },
+  {
+   "id": "cw",
+   "ar": "غسيل السيارات",
+   "en": "Car washing",
+   "g": "m",
+   "b": 300
+  },
+  {
+   "id": "fu",
+   "ar": "بنزين السيارات",
+   "en": "Car fuel",
+   "g": "m",
+   "b": 2500
+  },
+  {
+   "id": "gr",
+   "ar": "مصاريف البقالة",
+   "en": "Groceries",
+   "g": "m",
+   "b": 3000
+  },
+  {
+   "id": "vg",
+   "ar": "الخضار",
+   "en": "Vegetables",
+   "g": "m",
+   "b": 1500
+  },
+  {
+   "id": "fr",
+   "ar": "الفاكهة",
+   "en": "Fruit",
+   "g": "m",
+   "b": 1200
+  },
+  {
+   "id": "br",
+   "ar": "العيش",
+   "en": "Bread",
+   "g": "m",
+   "b": 300
+  },
+  {
+   "id": "mt",
+   "ar": "اللحوم",
+   "en": "Meat",
+   "g": "m",
+   "b": 3000
+  },
+  {
+   "id": "ch",
+   "ar": "الفراخ",
+   "en": "Chicken",
+   "g": "m",
+   "b": 1800
+  },
+  {
+   "id": "fs",
+   "ar": "السمك",
+   "en": "Fish",
+   "g": "m",
+   "b": 1200
+  },
+  {
+   "id": "ls",
+   "ar": "الدروس الخصوصية",
+   "en": "Private lessons",
+   "g": "m",
+   "b": 5000
+  },
+  {
+   "id": "cl",
+   "ar": "اشتراك ألعاب النادي",
+   "en": "Club sports subscription",
+   "g": "m",
+   "b": 1500
+  },
+  {
+   "id": "ph",
+   "ar": "تصوير الورق",
+   "en": "Photocopying",
+   "g": "m",
+   "b": 200
+  },
+  {
+   "id": "tr",
+   "ar": "مواصلات الأولاد",
+   "en": "Kids’ transport",
+   "g": "m",
+   "b": 1500
+  },
+  {
+   "id": "co",
+   "ar": "الملابس",
+   "en": "Clothes",
+   "g": "x",
+   "b": 2000
+  },
+  {
+   "id": "dc",
+   "ar": "تنظيف الملابس والسجاد",
+   "en": "Clothes & carpet cleaning",
+   "g": "x",
+   "b": 500
+  },
+  {
+   "id": "md",
+   "ar": "الأودية",
+   "en": "Medicines",
+   "g": "x",
+   "b": 800
+  },
+  {
+   "id": "cs",
+   "ar": "مستلزمات التنظيف",
+   "en": "Cleaning supplies",
+   "g": "x",
+   "b": 700
+  },
+  {
+   "id": "rp",
+   "ar": "إصلاح الأشياء",
+   "en": "Repairs",
+   "g": "x",
+   "b": 1000
+  }
+ ],
+ "inc": [
+  {
+   "id": "sal",
+   "ar": "الراتب",
+   "en": "Salary",
+   "b": 30000
+  },
+  {
+   "id": "oth",
+   "ar": "دخل آخر",
+   "en": "Other income",
+   "b": 0
+  }
+ ],
+ "d": {},
+ "u": "admin",
+ "ph": ""
+}
